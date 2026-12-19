@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@ajac-zero](https://github.com/ajac-zero) in [ajac-zero/example-rag-app](https://github.com/ajac-zero/example-rag-app).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # ⚡🤖 Example RAG Application
 
 <div align="center">
